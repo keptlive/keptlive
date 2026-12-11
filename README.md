@@ -19,7 +19,7 @@ I build tools for local and online communities, plus infrastructure for AI agent
 
 - [cx-bridge](https://github.com/keptlive/cx-bridge): send tasks, resumable sessions and inline messages across Claude Code, Codex, Antigravity and ACP/custom agent frameworks, with live hooks and a stdio MCP server.
 - [burndeck](https://github.com/keptlive/burndeck): an ESP32 desk display for Claude Code — live sessions, subagents, rate-limit burn, tap-to-answer prompts and a signed LAN UDP protocol. [Web flasher](https://keptlive.github.io/burndeck/).
-- [vin-mcp](https://github.com/keptlive/vin-mcp): VIN decoding, recalls and vehicle data through MCP and HTTP APIs, hosted at [mcp.vin](https://mcp.vin).
+- [MCP.vin](https://mcp.vin) reads a printed VIN from a photo, checks model-year recalls and compares dealer asking prices. Its [offline decoder](https://github.com/keptlive/vin-mcp) includes 26 documented NHTSA vPIC rule corrections.
 - [qr-mcp](https://github.com/keptlive/qr-mcp): styled SVG QR codes (URLs, Wi-Fi, vCards, gradients and center logos) and optional AI QR art for MCP clients.
 - [contextwire-mcp](https://github.com/keptlive/contextwire-mcp): web search, academic research and page extraction for MCP clients ([contextwire.dev](https://contextwire.dev)).
 
