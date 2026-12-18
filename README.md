@@ -26,6 +26,6 @@ Maintainer of [@wildroot-io](https://github.com/wildroot-io). [Wildroot](https:/
 - [contextwire-mcp](https://github.com/keptlive/contextwire-mcp) — archived legacy MCP repository for web search and cited extraction (hosted service at [contextwire.dev](https://contextwire.dev)).
 - [vin-mcp](https://github.com/keptlive/vin-mcp) — offline U.S. VIN decoder with a local NHTSA vPIC database and 26 documented rule corrections ([mcp.vin](https://mcp.vin)).
 - [cx-bridge](https://github.com/keptlive/cx-bridge) — zero-dependency CLI and MCP bridge across coding agents.
-- [systems-modeler](https://github.com/keptlive/systems-modeler) — experimental browser system-dynamics modeler with 1,000 XMILE models ([stockandflow.live](https://stockandflow.live)); also contributing upstream to [Simlin](https://simlin.com).
+- [systems-modeler](https://github.com/keptlive/systems-modeler) — experimental browser system-dynamics modeler with 1,000 XMILE models ([stockandflow.live](https://stockandflow.live)).
 
 Portfolio & live demos: [kept.live](https://kept.live)
