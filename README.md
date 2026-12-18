@@ -1,29 +1,31 @@
-### Keptlive
+### Matthew Broudy (`keptlive`)
 
-I build tools for local and online communities, plus infrastructure for AI agents and open protocols.
+I build self-hosted civic infrastructure that small towns can own and keep running, and experiment with transparent, user-controlled small machine learning models for social media and news.
 
-**Local communities**
+**Civic infrastructure (local communities)**
 
-- [community-forum](https://github.com/keptlive/community-forum): a deliberation site where neighbors open topics, vote on statements anonymously and get notified when something new comes up, with an optional WhatsApp voting bridge. Built on Polis. Live at [croton.forum](https://croton.forum).
+Live in Croton-on-Hudson at [croton.forum](https://croton.forum) and [croton.news](https://croton.news). Zero third-party trackers, zero SaaS auth lock-in, designed to run on a single modest CPU server.
 
-**Online communities**
+- [community-forum](https://github.com/keptlive/community-forum) — deliberation hub built on Polis: anonymous statement voting, topic notifications, optional WhatsApp bridge, and a built-in OIDC provider so towns do not depend on Auth0.
+- [polis](https://github.com/keptlive/polis) — minimal AGPL-3.0 fork of Polis stripping third-party analytics and external fonts for local deployments.
+- [community-calendar](https://github.com/keptlive/community-calendar) — self-hosted town events calendar with pluggable feed collectors, natural-language civic search, and local-only OCR for reading photographed flyers ([live](https://croton.forum/calendar)).
+- [community-petitions](https://github.com/keptlive/community-petitions) — attributed community petitions signed online or on printable paper sheets, with in-browser redaction before publishing ([live](https://croton.forum/petitions)).
+- [community-notify](https://github.com/keptlive/community-notify) — zero-dependency passwordless email and Web Push notifications for small community sites.
 
-- [Wildroot](https://github.com/wildroot-io): open infrastructure for decentralized naming, identity, communication and storage, so communities can run their own corner of the internet ([wildroot.io](https://wildroot.io)). The [project hub](https://wildroot-io.github.io) lists every project, including:
-  - [wildroot-web3-resolution](https://github.com/wildroot-io/wildroot-web3-resolution): resolve and verify names across Handshake, DNS, IPFS, Arweave, ENS, Nostr, AT Protocol and Tor.
-  - [hns-relay](https://github.com/wildroot-io/hns-relay): a Nostr relay with NIP-05 write admission for names under a community's own domain.
-  - [hns-nostr](https://github.com/wildroot-io/hns-nostr): look up a person's Nostr identity from a Handshake name or NIP-05 address, with chain and signature proofs.
-  - [hns-odoh](https://github.com/wildroot-io/hns-odoh): Oblivious DNS-over-HTTPS (RFC 9230) for Handshake names.
-  - [sia-ipfs-bridge](https://github.com/wildroot-io/sia-ipfs-bridge): serve content-addressed IPFS data stored on Sia with a trustless CAR gateway ([pinthis.cloud](https://pinthis.cloud)).
+**Wildroot: transparent, controllable ML & open protocols**
 
-**Agent & developer tools**
+Maintainer of [@wildroot-io](https://github.com/wildroot-io). [Wildroot](https://wildroot.io) is a live civic experiment in transparent, controllable machine learning for social media and news: fine-tuned 300M-parameter CPU models that read Bluesky and Mastodon posts without engagement ranking, enforce real-time opt-outs, and publish an open [model report card](https://wildroot.io/model/) and [live numbers](https://wildroot.io/numbers/).
 
-- [cx-bridge](https://github.com/keptlive/cx-bridge): send tasks, resumable sessions and inline messages across Claude Code, Codex, Antigravity and ACP/custom agent frameworks, with live hooks and a stdio MCP server.
-- [burndeck](https://github.com/keptlive/burndeck): an ESP32 desk display for Claude Code — live sessions, subagents, rate-limit burn, tap-to-answer prompts and a signed LAN UDP protocol. [Web flasher](https://keptlive.github.io/burndeck/).
-- [MCP.vin](https://mcp.vin) reads a printed VIN from a photo, checks model-year recalls and compares dealer asking prices. Its [offline decoder](https://github.com/keptlive/vin-mcp) includes 26 documented NHTSA vPIC rule corrections.
-- [qr-mcp](https://github.com/keptlive/qr-mcp): styled SVG QR codes (URLs, Wi-Fi, vCards, gradients and center logos) and optional AI QR art for MCP clients.
-- [contextwire-mcp](https://github.com/keptlive/contextwire-mcp): web search, academic research and page extraction for MCP clients ([contextwire.dev](https://contextwire.dev)).
+- [localmail](https://github.com/wildroot-io/localmail) — read-only Gmail reader that sorts mail on your own CPU with two fine-tuned 33M ONNX models; no mail leaves the machine.
+- [Hugging Face (`bpmatt`)](https://huggingface.co/bpmatt) — open small models (17M–3.7B ONNX/GGUF) built to run on ordinary CPUs and phones.
+- [wildroot-web3-resolution](https://github.com/wildroot-io/wildroot-web3-resolution) — written specification and reference implementation for verifiable name resolution across Handshake (SPV + DANE/DNSSEC), ICANN ODoH, IPFS, Arweave, ENS, Nostr, AT Protocol, and Tor.
+- Also in [@wildroot-io](https://wildroot-io.github.io): [hns-odoh](https://github.com/wildroot-io/hns-odoh), [hns-nostr](https://github.com/wildroot-io/hns-nostr), [hns-relay](https://github.com/wildroot-io/hns-relay), [sia-ipfs-bridge](https://github.com/wildroot-io/sia-ipfs-bridge), [handshake-apps](https://github.com/wildroot-io/handshake-apps), [searchgate](https://github.com/wildroot-io/searchgate).
 
-**Modeling & web apps**
+**Other open tools**
 
-- [systems-modeler](https://github.com/keptlive/systems-modeler): an interactive system dynamics modeler with a curated library of 1,000 XMILE models, native simulation and MCP sensitivity tools, live at [stockandflow.live](https://stockandflow.live). Built alongside [Simlin](https://simlin.com).
-- [plate-tracker](https://github.com/keptlive/plate-tracker): a road-trip game for spotting license plates from all 50 states. [Play it](https://keptlive.github.io/plate-tracker/).
+- [contextwire-mcp](https://github.com/keptlive/contextwire-mcp) — self-hosted web search, academic research, and cited page extraction ([contextwire.dev](https://contextwire.dev)).
+- [vin-mcp](https://github.com/keptlive/vin-mcp) — offline U.S. VIN decoder with a local NHTSA vPIC database and 26 documented rule corrections ([mcp.vin](https://mcp.vin)).
+- [cx-bridge](https://github.com/keptlive/cx-bridge) — zero-dependency CLI and MCP bridge across coding agents.
+- [systems-modeler](https://github.com/keptlive/systems-modeler) — experimental browser system-dynamics modeler with 1,000 XMILE models ([stockandflow.live](https://stockandflow.live)); also contributing upstream to [Simlin](https://simlin.com).
+
+Portfolio & live demos: [kept.live](https://kept.live)
