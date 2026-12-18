@@ -12,9 +12,9 @@ Live in Croton-on-Hudson at [croton.forum](https://croton.forum) and [croton.new
 - [community-petitions](https://github.com/keptlive/community-petitions) — attributed community petitions signed online or on printable paper sheets, with in-browser redaction before publishing ([live](https://croton.forum/petitions)).
 - [community-notify](https://github.com/keptlive/community-notify) — zero-dependency passwordless email and Web Push notifications for small community sites.
 
-**Wildroot: transparent, controllable ML & open protocols**
+**Wildroot: transparent, controllable ML & experimental browser**
 
-Maintainer of [@wildroot-io](https://github.com/wildroot-io). [Wildroot](https://wildroot.io) is a live civic experiment in transparent, controllable machine learning for social media and news: fine-tuned 300M-parameter CPU models that read Bluesky and Mastodon posts without engagement ranking, enforce real-time opt-outs, and publish an open [model report card](https://wildroot.io/model/) and [live numbers](https://wildroot.io/numbers/).
+Maintainer of [@wildroot-io](https://github.com/wildroot-io). [Wildroot](https://wildroot.io) is a live civic experiment in transparent, controllable machine learning for social media and news: fine-tuned 300M-parameter CPU models that read Bluesky and Mastodon posts without engagement ranking, enforce real-time opt-outs, and publish an open [model report card](https://wildroot.io/model/) and [live numbers](https://wildroot.io/numbers/). We also built the experimental [Wildroot Browser](https://wildroot.io/browser/) ([Linux & Windows downloads](https://wildroot.io/download/)) with decentralized Handshake SPV + DANE identity, IPFS/Arweave/Sia storage, and one-click publishing of decentralized websites across protocols.
 
 - [localmail](https://github.com/wildroot-io/localmail) — read-only Gmail reader that sorts mail on your own CPU with two fine-tuned 33M ONNX models; no mail leaves the machine.
 - [Hugging Face (`bpmatt`)](https://huggingface.co/bpmatt) — open small models (17M–3.7B ONNX/GGUF) built to run on ordinary CPUs and phones.
